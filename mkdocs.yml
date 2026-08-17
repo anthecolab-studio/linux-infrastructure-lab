@@ -1,0 +1,5 @@
+site_name: Linux Infrastructure Lab
+site_url: https://anthecolab-studio.github.io/linux-infrastructure-lab/
+theme:
+  name: material
+
