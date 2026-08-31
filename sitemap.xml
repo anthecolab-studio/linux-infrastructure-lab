@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+         <loc>https://anthecolab-studio.github.io/linux-infrastructure-lab/</loc>
+         <lastmod>2026-08-31</lastmod>
+    </url>
+    <url>
+         <loc>https://anthecolab-studio.github.io/linux-infrastructure-lab/failures/</loc>
+         <lastmod>2026-08-31</lastmod>
+    </url>
+    <url>
+         <loc>https://anthecolab-studio.github.io/linux-infrastructure-lab/failures/pattern/</loc>
+         <lastmod>2026-08-31</lastmod>
+    </url>
+    <url>
+         <loc>https://anthecolab-studio.github.io/linux-infrastructure-lab/runbooks/</loc>
+         <lastmod>2026-08-31</lastmod>
+    </url>
+    <url>
+         <loc>https://anthecolab-studio.github.io/linux-infrastructure-lab/runbooks/lab-network/</loc>
+         <lastmod>2026-08-31</lastmod>
+    </url>
+    <url>
+         <loc>https://anthecolab-studio.github.io/linux-infrastructure-lab/runbooks/ser9-proxmox/</loc>
+         <lastmod>2026-08-31</lastmod>
+    </url>
+</urlset>
